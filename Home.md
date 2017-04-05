@@ -4,11 +4,11 @@ We decided to create a plugin for Mission Planner in order to send GPS data easi
 ![Connection Form](http://i.imgur.com/C5BRy9S.png)
 
 ## Installation
-Download the .rar file from the link bellow:
+Download the .dll file from the link bellow:
 
 [TcpStreamPlugin](https://github.com/Nereidregulus/TcpStreamPlugin/blob/master/Download_plugin/TcpStream.dll?raw=true)
 
-Decompress the .rar file, and simply drag and drop its content in your Mission Planner folder in /plugins directory (by default: “C:\Program Files (x86)\Mission Planner\plugins”).
+Simply drag and drop the file in your Mission Planner folder in /plugins directory (by default: “C:\Program Files (x86)\Mission Planner\plugins”).
 
 ## Utilisation
 To open the windows which allow you to connect to a server, right click on the main map in the Flight Data tab. Select Server Connection, enter a username, the server IP and port, connect and now Mission Planner should send your GPS data to the server!
