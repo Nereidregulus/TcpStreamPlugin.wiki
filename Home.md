@@ -15,4 +15,6 @@ To open the windows which allow you to connect to a server, right click on the m
 
 ![Utilisation](http://i.imgur.com/JdB7CXT.png)
 
+## Server
+[Server](https://github.com/RReivax/ODM/wiki)
  
