@@ -3,13 +3,10 @@ We decided to create a plugin for Mission Planner in order to send GPS data easi
 
 ![Connection Form](http://i.imgur.com/C5BRy9S.png)
 
-## Download
-
- 
 ## Installation
 Download the .rar file from the link bellow:
 
-[Mediafire: TcpStreamPlugin.1.3](http://www.mediafire.com/file/zk4kwbb3m65dl1p/TcpStreamPlugin.1.3.rar)
+[TcpStreamPlugin](https://github.com/Nereidregulus/TcpStreamPlugin/blob/master/Download_plugin/TcpStream.dll?raw=true)
 
 Decompress the .rar file, and simply drag and drop its content in your Mission Planner folder in /plugins directory (by default: “C:\Program Files (x86)\Mission Planner\plugins”).
 
